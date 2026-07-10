@@ -1,0 +1,7 @@
+.deps/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Advanced Project Statement.pdf
+Project Guide Final.ipynb
+Project Video Resources.pdf
